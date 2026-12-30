@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+bg3d/
+chars3d/
+seq3d/
+video*.mp4
+still*.png
