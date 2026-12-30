@@ -14,6 +14,14 @@ The plugin exposes the skill instructions; rendering still runs locally and requ
 
 This is a Claude Code plugin layout, not a promise that every Claude app accepts the folder as an upload. Other Claude clients may support uploading a skill separately, but the renderer will only work if that client can access the complete project files and run the local dependencies.
 
+## Standalone skill archive
+
+The repository root also contains `mystery-animation-v2.2.skill`, a standalone bundle with `SKILL.md` at the expected skill-folder root and its referenced resources alongside it. Rebuild it after editing the skill or bundled files with:
+
+```sh
+python scripts/package_skill.py
+```
+
 ## Workflow notes
 
 - The final renderer is `scripts/fpv_continuous.py`; the 30 fps background and character pipeline is not interchangeable with the legacy 15 fps background renderer.
